@@ -27,5 +27,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec prisma generate
       - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
       # next build directly, so CI skips the postbuild `prisma db push`.
       - run: pnpm exec next build
